@@ -1,0 +1,108 @@
+{
+  "name": "zenodo_cyclic_gate",
+  "status": "all_24_groups_trained_and_scored",
+  "evaluation_module": "/home/wujingxin/HiST-GP/output/zenodo_cyclic_gate/eval_cyclic.py",
+  "does_not_call": "train_eval.eval_holdout_pearson",
+  "split": {
+    "source": "/home/wujingxin/hcc-compartment-archive/cyclic_split.csv",
+    "copy": "/home/wujingxin/HiST-GP/output/zenodo_cyclic_gate/config/cyclic_split.csv",
+    "lists": "/home/wujingxin/HiST-GP/output/zenodo_cyclic_gate/config/folds",
+    "order": ["71", "72", "73", "74", "83", "84", "85", "86"],
+    "rule": "Fold i tests patient i. Validation is the next patient. Fold 8 validates on patient 71. The other six patients train.",
+    "folds": [
+      {"fold": 1, "test": "71", "validation": "72", "train": ["73", "74", "83", "84", "85", "86"]},
+      {"fold": 2, "test": "72", "validation": "73", "train": ["71", "74", "83", "84", "85", "86"]},
+      {"fold": 3, "test": "73", "validation": "74", "train": ["71", "72", "83", "84", "85", "86"]},
+      {"fold": 4, "test": "74", "validation": "83", "train": ["71", "72", "73", "84", "85", "86"]},
+      {"fold": 5, "test": "83", "validation": "84", "train": ["71", "72", "73", "74", "85", "86"]},
+      {"fold": 6, "test": "84", "validation": "85", "train": ["71", "72", "73", "74", "83", "86"]},
+      {"fold": 7, "test": "85", "validation": "86", "train": ["71", "72", "73", "74", "83", "84"]},
+      {"fold": 8, "test": "86", "validation": "71", "train": ["72", "73", "74", "83", "84", "85"]}
+    ]
+  },
+  "seeds": [42, 43, 44],
+  "models": ["hist_gp", "keep_gp", "halfmix", "gate_slide", "gate_block16", "gate_spatial"],
+  "checkpoint": {
+    "function": "validation_checkpoint",
+    "who": "HiST-GP, KeepGP, and the three gates call this same function. g=0.5 has no checkpoint.",
+    "slides": "validation patient only",
+    "cells": "mask != 0",
+    "gene_summary": "one Pearson per gene, then the arithmetic mean of finite gene Pearsons",
+    "slide_summary": "one score per validation slide, then the arithmetic mean of those slide scores",
+    "pooled_slides": "saved as pooled_sensitivity and not used to select the checkpoint",
+    "test_patient": "expression and scores from the test patient cannot be passed; role must be validation",
+    "constant_genes": "a gene with undefined Pearson is left out of that slide mean",
+    "old_function": "eval_holdout_pearson remains unchanged and is not the selection rule"
+  },
+  "final_metrics": {
+    "computed_on": "test slides, after every checkpoint is fixed",
+    "three_numbers_saved_separately": [
+      "tissue_gene_median",
+      "compartment_reference",
+      "residual_correlation"
+    ],
+    "no_weighted_composite": true,
+    "tissue_gene_median": "On mask != 0, one Pearson per gene against measured expression. The slide score is the median of finite gene Pearsons.",
+    "compartment_reference": "For codes 1, 2, and 3, the reference value is the arithmetic mean of true expression over training-slide cells of that code. A training slide contributes a code only when that code has at least 8 cells. The mean is mapped onto the test slide by the test slide's own labels. Cells whose code has no training mean are excluded. The slide score is the median of finite gene Pearsons. Test and validation expression are not used to build the mean.",
+    "residual_correlation": "On the test slide, prediction and measurement each subtract their own code-wise mean. Codes 1, 2, and 3 with fewer than 8 cells are excluded. The slide score is the median of finite gene Pearsons.",
+    "slide_to_patient": "Each test slide is scored separately. A patient's three scores are the arithmetic means of its slide scores.",
+    "pooled_sensitivity": "Concatenating a patient's test slides before the gene Pearson is saved separately and is not the primary result.",
+    "patient_to_cohort": "The eight patients are the statistical units. Quartiles use NumPy quantile with the linear method: first quartile, median, third quartile.",
+    "seeds_before_cohort": "The three seeds of one patient are aggregated before the eight-patient quartiles. The 24 runs are not 24 patients.",
+    "seed_aggregation_method": "arithmetic_mean",
+    "seed_sensitivity": "median of the three seeds, saved separately",
+    "per_seed_results": "kept for every metric"
+  },
+  "inputs": {
+    "cyclic_split": "/home/wujingxin/hcc-compartment-archive/cyclic_split.csv",
+    "fold_lists": "/home/wujingxin/HiST-GP/output/zenodo_cyclic_gate/config/folds",
+    "gigapath_features": "/home/wujingxin/HiST-GP/output/zenodo_liv/features/features_by_sample.pkl",
+    "ctranspath_root": "/home/wujingxin/HiST-GP/output/zenodo_liv_ct",
+    "sample_list": "/home/wujingxin/HiST-GP/output/zenodo_liv/pre_slides.txt",
+    "gene_list": "/home/wujingxin/HiST-GP/output/zenodo_liv/gene_list.json",
+    "gene_maps": "/home/wujingxin/HiST-GP/output/zenodo_liv/gene_maps",
+    "he": "/home/wujingxin/HiST-GP/output/zenodo_liv/he",
+    "masks": "/home/wujingxin/HiST-GP/output/zenodo_liv/compartment",
+    "mask_use": "Only the 14 slides named by the fold lists. Other npy files in the compartment directory are not part of this experiment."
+  },
+  "outputs": {
+    "root": "/home/wujingxin/HiST-GP/output/zenodo_cyclic_gate",
+    "protocol": "/home/wujingxin/HiST-GP/output/zenodo_cyclic_gate/config/protocol.json",
+    "evaluation": "/home/wujingxin/HiST-GP/output/zenodo_cyclic_gate/eval_cyclic.py",
+    "function_check": "/home/wujingxin/HiST-GP/output/zenodo_cyclic_gate/tests/eval_function_check.json",
+    "parents": "/home/wujingxin/HiST-GP/output/zenodo_cyclic_gate/runs/seed{42,43,44}/fold{01-08}/{hist_gp,keep_gp}",
+    "gates": "/home/wujingxin/HiST-GP/output/zenodo_cyclic_gate/runs/seed{42,43,44}/fold{01-08}/{gate_slide,gate_block16,gate_spatial}",
+    "predictions": "/home/wujingxin/HiST-GP/output/zenodo_cyclic_gate/predictions/seed{42,43,44}/fold{01-08}/{model}/{slide}.npy",
+    "scripts": "/home/wujingxin/HiST-GP/output/zenodo_cyclic_gate/{cyclic_common.py,run_cyclic_parents.py,run_cyclic_gates.py,score_cyclic_halfmix.py,score_cyclic_final.py}",
+    "final_score_check": "/home/wujingxin/HiST-GP/output/zenodo_cyclic_gate/tests/final_score_check.json",
+    "checkpoint_scores": "/home/wujingxin/HiST-GP/output/zenodo_cyclic_gate/scores/checkpoint/seed{42,43,44}/fold{01-08}/{model}.json",
+    "per_slide_scores": "/home/wujingxin/HiST-GP/output/zenodo_cyclic_gate/scores/per_slide/seed{42,43,44}/fold{01-08}.json",
+    "per_patient_scores": "/home/wujingxin/HiST-GP/output/zenodo_cyclic_gate/scores/per_patient.json",
+    "cohort_primary": "/home/wujingxin/HiST-GP/output/zenodo_cyclic_gate/scores/cohort_primary.json",
+    "cohort_pooled_sensitivity": "/home/wujingxin/HiST-GP/output/zenodo_cyclic_gate/scores/cohort_pooled_sensitivity.json"
+  },
+  "do_not_write": [
+    "/home/wujingxin/HiST-GP/output/zenodo_patient_pure",
+    "/home/wujingxin/HiST-GP/output/zenodo_liv",
+    "/home/wujingxin/HiST-GP/output/zenodo_liv_ct",
+    "/home/wujingxin/hcc-compartment-archive",
+    "/home/wujingxin/HiST-GP/train_eval.py",
+    "/home/wujingxin/HiST-GP/train_eval_fusion.py",
+    "/home/wujingxin/HiST-GP/train_eval_frozen_gate.py",
+    "/home/wujingxin/HiST-GP/run_zenodo_patient_pure.py",
+    "/home/wujingxin/HiST-GP/run_zenodo_patient_pure_gate.py",
+    "/home/wujingxin/HiST-GP/score_pure_readouts.py",
+    "/home/wujingxin/HiST-GP/gene_level_p0.py"
+  ],
+  "training_settings_inherited_not_reopened": {
+    "parent_epochs": 150,
+    "gate_epochs": 40,
+    "eval_every": 5,
+    "batch_size": 2,
+    "optimizer": "Adam lr 0.001, weight_decay 1e-4, cosine eta_min 1e-5",
+    "loss": "full-grid MSE",
+    "parent_features": "HiST-GP uses frozen GigaPath. KeepGP concatenates projected CTransPath with GigaPath and has no gate.",
+    "gate_mix": "g * KeepGP + (1 - g) * HiST-GP, parents frozen",
+    "halfmix": "0.5 * new HiST-GP prediction + 0.5 * new KeepGP prediction"
+  }
+}

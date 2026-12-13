@@ -1,0 +1,23 @@
+{
+  "epoch": 15,
+  "val_primary": 0.35791433351932866,
+  "val_per_slide": [
+    {
+      "slide_id": "86_2",
+      "score": 0.3109966699531003,
+      "n_genes": 1799,
+      "n_cells": 240
+    },
+    {
+      "slide_id": "86_3",
+      "score": 0.40483199708555695,
+      "n_genes": 1799,
+      "n_cells": 314
+    }
+  ],
+  "val_pooled_sensitivity_not_used": 0.34623192084152793,
+  "seed": 42,
+  "fold": 7,
+  "name": "hist_gp",
+  "test_slides_used": false
+}

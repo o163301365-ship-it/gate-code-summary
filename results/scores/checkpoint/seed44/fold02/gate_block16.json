@@ -1,0 +1,30 @@
+{
+  "epoch": 5,
+  "val_primary": 0.5232149639354142,
+  "val_per_slide": [
+    {
+      "slide_id": "73_2",
+      "score": 0.6058173823956344,
+      "n_genes": 1800,
+      "n_cells": 375
+    },
+    {
+      "slide_id": "73_3",
+      "score": 0.44061254547519396,
+      "n_genes": 1800,
+      "n_cells": 212
+    }
+  ],
+  "val_pooled_sensitivity_not_used": 0.583656682016934,
+  "seed": 44,
+  "fold": 2,
+  "name": "gate_block16",
+  "test_slides_used": false,
+  "hist_gp_checkpoint": "/home/wujingxin/HiST-GP/output/zenodo_cyclic_gate/runs/seed44/fold02/hist_gp/best_model.pth",
+  "keep_gp_checkpoint": "/home/wujingxin/HiST-GP/output/zenodo_cyclic_gate/runs/seed44/fold02/keep_gp/best_model.pth",
+  "test_predictions_written": true,
+  "test_scores_used_for_selection": false,
+  "freeze_epochs": 40,
+  "freeze_parent_tensors": 423,
+  "freeze_status": "ok"
+}

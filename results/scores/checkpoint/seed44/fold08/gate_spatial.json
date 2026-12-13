@@ -1,0 +1,30 @@
+{
+  "epoch": 40,
+  "val_primary": 0.4279747143566179,
+  "val_per_slide": [
+    {
+      "slide_id": "71_2",
+      "score": 0.47504306362937015,
+      "n_genes": 1796,
+      "n_cells": 109
+    },
+    {
+      "slide_id": "71_3",
+      "score": 0.3809063650838656,
+      "n_genes": 1800,
+      "n_cells": 230
+    }
+  ],
+  "val_pooled_sensitivity_not_used": 0.3012397128555716,
+  "seed": 44,
+  "fold": 8,
+  "name": "gate_spatial",
+  "test_slides_used": false,
+  "hist_gp_checkpoint": "/home/wujingxin/HiST-GP/output/zenodo_cyclic_gate/runs/seed44/fold08/hist_gp/best_model.pth",
+  "keep_gp_checkpoint": "/home/wujingxin/HiST-GP/output/zenodo_cyclic_gate/runs/seed44/fold08/keep_gp/best_model.pth",
+  "test_predictions_written": true,
+  "test_scores_used_for_selection": false,
+  "freeze_epochs": 40,
+  "freeze_parent_tensors": 423,
+  "freeze_status": "ok"
+}

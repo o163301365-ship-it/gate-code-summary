@@ -1,0 +1,358 @@
+{
+  "source": "tests/gate_weight_audit.json",
+  "patient_summary_is_equal_weight_slides_then_mean_of_three_seeds": true,
+  "no_significance_test": true,
+  "levels": {
+    "slide": {
+      "patients": [
+        {
+          "patient": "71",
+          "g_seed_mean": 0.5242679268121719,
+          "g_seeds": [
+            0.4684218317270279,
+            0.3450296223163605,
+            0.7593523263931274
+          ],
+          "g_seed_range": 0.41432270407676697,
+          "within_std_seed_mean": 0.0,
+          "abs_from_half_seed_mean": 0.14863362411657968,
+          "fraction_within_0.05_seed_mean": 0.3333333333333333
+        },
+        {
+          "patient": "72",
+          "g_seed_mean": 0.43919018904368085,
+          "g_seeds": [
+            0.47980330884456635,
+            0.17958436906337738,
+            0.6581828892230988
+          ],
+          "g_seed_range": 0.4785985201597214,
+          "within_std_seed_mean": 0.0,
+          "abs_from_half_seed_mean": 0.166265070438385,
+          "fraction_within_0.05_seed_mean": 0.3333333333333333
+        },
+        {
+          "patient": "73",
+          "g_seed_mean": 0.20802327866355577,
+          "g_seeds": [
+            0.0442495234310627,
+            0.1607779785990715,
+            0.41904233396053314
+          ],
+          "g_seed_range": 0.37479281052947044,
+          "within_std_seed_mean": 0.0,
+          "abs_from_half_seed_mean": 0.2919767213364442,
+          "fraction_within_0.05_seed_mean": 0.0
+        },
+        {
+          "patient": "74",
+          "g_seed_mean": 0.6032747079928716,
+          "g_seeds": [
+            0.370274618268013,
+            0.8025996685028076,
+            0.6369498372077942
+          ],
+          "g_seed_range": 0.4323250502347946,
+          "within_std_seed_mean": 0.0,
+          "abs_from_half_seed_mean": 0.18975829581419626,
+          "fraction_within_0.05_seed_mean": 0.0
+        },
+        {
+          "patient": "83",
+          "g_seed_mean": 0.16590573514501253,
+          "g_seeds": [
+            0.08497155457735062,
+            0.044891830533742905,
+            0.3678538203239441
+          ],
+          "g_seed_range": 0.3229619897902012,
+          "within_std_seed_mean": 0.0,
+          "abs_from_half_seed_mean": 0.33409426485498744,
+          "fraction_within_0.05_seed_mean": 0.0
+        },
+        {
+          "patient": "84",
+          "g_seed_mean": 0.3794481235866745,
+          "g_seeds": [
+            0.6345943808555603,
+            0.01778749469667673,
+            0.48596249520778656
+          ],
+          "g_seed_range": 0.6168068861588836,
+          "within_std_seed_mean": 0.0,
+          "abs_from_half_seed_mean": 0.21028146365036568,
+          "fraction_within_0.05_seed_mean": 0.3333333333333333
+        },
+        {
+          "patient": "85",
+          "g_seed_mean": 0.3985150953133901,
+          "g_seeds": [
+            0.4655258357524872,
+            0.3919372856616974,
+            0.3380821645259857
+          ],
+          "g_seed_range": 0.12744367122650146,
+          "within_std_seed_mean": 0.0,
+          "abs_from_half_seed_mean": 0.10148490468660991,
+          "fraction_within_0.05_seed_mean": 0.3333333333333333
+        },
+        {
+          "patient": "86",
+          "g_seed_mean": 0.6770675083001455,
+          "g_seeds": [
+            0.7691218852996826,
+            0.3191571831703186,
+            0.9429234564304352
+          ],
+          "g_seed_range": 0.6237662732601166,
+          "within_std_seed_mean": 0.0,
+          "abs_from_half_seed_mean": 0.29762938618659973,
+          "fraction_within_0.05_seed_mean": 0.0
+        }
+      ],
+      "across_patient_mean": 0.42446157060718787,
+      "across_patient_median": 0.41885264217853546,
+      "across_patient_std": 0.16671765918135156,
+      "across_patient_min": 0.16590573514501253,
+      "across_patient_max": 0.6770675083001455,
+      "median_within_patient_seed_range": 0.4233238771557808,
+      "mean_within_slide_std": 0.0,
+      "mean_abs_from_half": 0.217515466385521,
+      "mean_fraction_within_0.05": 0.16666666666666666
+    },
+    "block16": {
+      "patients": [
+        {
+          "patient": "71",
+          "g_seed_mean": 0.615897300114476,
+          "g_seeds": [
+            0.8015298334129026,
+            0.3147244970197929,
+            0.7314375699107325
+          ],
+          "g_seed_range": 0.48680533639310974,
+          "within_std_seed_mean": 0.07198292188871258,
+          "abs_from_half_seed_mean": 0.24587750285507246,
+          "fraction_within_0.05_seed_mean": 0.011594202898550725
+        },
+        {
+          "patient": "72",
+          "g_seed_mean": 0.3725530854643074,
+          "g_seeds": [
+            0.35698254973282145,
+            0.14093291290320298,
+            0.6197437937568977
+          ],
+          "g_seed_range": 0.4788108808536947,
+          "within_std_seed_mean": 0.04276661390630915,
+          "abs_from_half_seed_mean": 0.20981234926533723,
+          "fraction_within_0.05_seed_mean": 0.034936015514760575
+        },
+        {
+          "patient": "73",
+          "g_seed_mean": 0.23499887427658747,
+          "g_seeds": [
+            0.06557584813356682,
+            0.14213930944657927,
+            0.49728146524961636
+          ],
+          "g_seed_range": 0.43170561711604954,
+          "within_std_seed_mean": 0.034220126190139276,
+          "abs_from_half_seed_mean": 0.2722414134704358,
+          "fraction_within_0.05_seed_mean": 0.25881341719077566
+        },
+        {
+          "patient": "74",
+          "g_seed_mean": 0.5834133535894068,
+          "g_seeds": [
+            0.26472339978738335,
+            0.8514316563039865,
+            0.6340850046768508
+          ],
+          "g_seed_range": 0.5867082565166032,
+          "within_std_seed_mean": 0.059571576783039926,
+          "abs_from_half_seed_mean": 0.240264420397818,
+          "fraction_within_0.05_seed_mean": 0.0006944444444444445
+        },
+        {
+          "patient": "83",
+          "g_seed_mean": 0.17149939280373197,
+          "g_seeds": [
+            0.08006449549042798,
+            0.0488502081245818,
+            0.3855834747961861
+          ],
+          "g_seed_range": 0.3367332666716043,
+          "within_std_seed_mean": 0.022918841993787537,
+          "abs_from_half_seed_mean": 0.328500607196268,
+          "fraction_within_0.05_seed_mean": 0.0
+        },
+        {
+          "patient": "84",
+          "g_seed_mean": 0.38462223946368734,
+          "g_seeds": [
+            0.5320638484190781,
+            0.024170018795821674,
+            0.5976328511761624
+          ],
+          "g_seed_range": 0.5734628323803407,
+          "within_std_seed_mean": 0.050292294985191825,
+          "abs_from_half_seed_mean": 0.21207551440892516,
+          "fraction_within_0.05_seed_mean": 0.23348108869464354
+        },
+        {
+          "patient": "85",
+          "g_seed_mean": 0.34961304563706314,
+          "g_seeds": [
+            0.4911933756250096,
+            0.3179591705714624,
+            0.23968659071471748
+          ],
+          "g_seed_range": 0.2515067849102921,
+          "within_std_seed_mean": 0.060595635550332226,
+          "abs_from_half_seed_mean": 0.17394733855261266,
+          "fraction_within_0.05_seed_mean": 0.06614173228346457
+        },
+        {
+          "patient": "86",
+          "g_seed_mean": 0.6860058821418757,
+          "g_seeds": [
+            0.7846905298744608,
+            0.38150987239463563,
+            0.8918172441565307
+          ],
+          "g_seed_range": 0.5103073717618951,
+          "within_std_seed_mean": 0.045043580834400805,
+          "abs_from_half_seed_mean": 0.26512994813190355,
+          "fraction_within_0.05_seed_mean": 0.06580856334041048
+        }
+      ],
+      "across_patient_mean": 0.424825396686392,
+      "across_patient_median": 0.37858766246399733,
+      "across_patient_std": 0.17323669404602285,
+      "across_patient_min": 0.17149939280373197,
+      "across_patient_max": 0.6860058821418757,
+      "median_within_patient_seed_range": 0.48280810862340223,
+      "mean_within_slide_std": 0.048423949016489165,
+      "mean_abs_from_half": 0.2434811367847966,
+      "mean_fraction_within_0.05": 0.08393368304588125
+    },
+    "spatial": {
+      "patients": [
+        {
+          "patient": "71",
+          "g_seed_mean": 0.5929168446574399,
+          "g_seeds": [
+            0.8290935267971054,
+            0.19561227467785935,
+            0.7540447324973549
+          ],
+          "g_seed_range": 0.633481252119246,
+          "within_std_seed_mean": 0.16471314141156446,
+          "abs_from_half_seed_mean": 0.32287335171729054,
+          "fraction_within_0.05_seed_mean": 0.04097194522005053
+        },
+        {
+          "patient": "72",
+          "g_seed_mean": 0.32519005523200656,
+          "g_seeds": [
+            0.44575525265207405,
+            0.07409365094389132,
+            0.45572126210005437
+          ],
+          "g_seed_range": 0.38162761115616306,
+          "within_std_seed_mean": 0.13362303793166896,
+          "abs_from_half_seed_mean": 0.24568517640093335,
+          "fraction_within_0.05_seed_mean": 0.11215705219549155
+        },
+        {
+          "patient": "73",
+          "g_seed_mean": 0.31810135586798366,
+          "g_seeds": [
+            0.24364346771224538,
+            0.1449487407581658,
+            0.5657118591335397
+          ],
+          "g_seed_range": 0.42076311837537395,
+          "within_std_seed_mean": 0.12100854536558243,
+          "abs_from_half_seed_mean": 0.25238004061019353,
+          "fraction_within_0.05_seed_mean": 0.10074423480083856
+        },
+        {
+          "patient": "74",
+          "g_seed_mean": 0.6449056657536066,
+          "g_seeds": [
+            0.6344222436123363,
+            0.7788472276969896,
+            0.5214475259514941
+          ],
+          "g_seed_range": 0.2573997017454954,
+          "within_std_seed_mean": 0.1450177536201701,
+          "abs_from_half_seed_mean": 0.20002849488404928,
+          "fraction_within_0.05_seed_mean": 0.13132464278097675
+        },
+        {
+          "patient": "83",
+          "g_seed_mean": 0.19389529441027564,
+          "g_seeds": [
+            0.15160634753819396,
+            0.1635252283316383,
+            0.26655430736099467
+          ],
+          "g_seed_range": 0.1149479598228007,
+          "within_std_seed_mean": 0.13866572263289303,
+          "abs_from_half_seed_mean": 0.3170239841961797,
+          "fraction_within_0.05_seed_mean": 0.0425531914893617
+        },
+        {
+          "patient": "84",
+          "g_seed_mean": 0.3815328656253354,
+          "g_seeds": [
+            0.48205429494879115,
+            0.041467176569759456,
+            0.6210771253574556
+          ],
+          "g_seed_range": 0.5796099487876962,
+          "within_std_seed_mean": 0.13349029175963525,
+          "abs_from_half_seed_mean": 0.26308311010593644,
+          "fraction_within_0.05_seed_mean": 0.13650800226466162
+        },
+        {
+          "patient": "85",
+          "g_seed_mean": 0.4167887093455303,
+          "g_seeds": [
+            0.5997019416410623,
+            0.39033135775271366,
+            0.2603328286428151
+          ],
+          "g_seed_range": 0.3393691129982472,
+          "within_std_seed_mean": 0.14316828802280468,
+          "abs_from_half_seed_mean": 0.19112159396054862,
+          "fraction_within_0.05_seed_mean": 0.12493438320209975
+        },
+        {
+          "patient": "86",
+          "g_seed_mean": 0.5318949376383529,
+          "g_seeds": [
+            0.5547028544471617,
+            0.37780220938417386,
+            0.663179749083723
+          ],
+          "g_seed_range": 0.28537753969954915,
+          "within_std_seed_mean": 0.17556260987213756,
+          "abs_from_half_seed_mean": 0.18877365713387395,
+          "fraction_within_0.05_seed_mean": 0.13203733191790518
+        }
+      ],
+      "across_patient_mean": 0.42565321606631634,
+      "across_patient_median": 0.3991607874854328,
+      "across_patient_std": 0.14349792242208798,
+      "across_patient_min": 0.19389529441027564,
+      "across_patient_max": 0.6449056657536066,
+      "median_within_patient_seed_range": 0.3604983620772051,
+      "mean_within_slide_std": 0.14440617382705706,
+      "mean_abs_from_half": 0.2476211761261257,
+      "mean_fraction_within_0.05": 0.10265384798392321
+    }
+  }
+}

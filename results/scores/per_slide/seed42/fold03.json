@@ -1,0 +1,306 @@
+{
+  "seed": 42,
+  "fold": 3,
+  "models": {
+    "hist_gp": {
+      "model": "hist_gp",
+      "seed": 42,
+      "fold": 3,
+      "test_patient": "73",
+      "primary": {
+        "tissue_gene_median": 0.5689062810405751,
+        "compartment_reference": 0.24217526459919808,
+        "residual_correlation": 0.48943685366446266
+      },
+      "per_slide": [
+        {
+          "slide_id": "73_2",
+          "tissue_gene_median": {
+            "score": 0.6802020649294123,
+            "n_genes": 1800
+          },
+          "compartment_reference": {
+            "score": 0.18296200067609958,
+            "n_genes": 1800
+          },
+          "residual_correlation": {
+            "score": 0.6140807764869959,
+            "n_genes": 1800
+          }
+        },
+        {
+          "slide_id": "73_3",
+          "tissue_gene_median": {
+            "score": 0.45761049715173785,
+            "n_genes": 1800
+          },
+          "compartment_reference": {
+            "score": 0.3013885285222966,
+            "n_genes": 1800
+          },
+          "residual_correlation": {
+            "score": 0.36479293084192943,
+            "n_genes": 1800
+          }
+        }
+      ],
+      "pooled_sensitivity_not_primary": {
+        "tissue_gene_median": 0.6427262447935327,
+        "compartment_reference": 0.33090286270217306,
+        "residual_correlation": 0.5431469686118795,
+        "n_cells": 587
+      },
+      "used_for_checkpoint_selection": false
+    },
+    "keep_gp": {
+      "model": "keep_gp",
+      "seed": 42,
+      "fold": 3,
+      "test_patient": "73",
+      "primary": {
+        "tissue_gene_median": 0.575182267282697,
+        "compartment_reference": 0.24217526459919808,
+        "residual_correlation": 0.5087300701813637
+      },
+      "per_slide": [
+        {
+          "slide_id": "73_2",
+          "tissue_gene_median": {
+            "score": 0.6793864661021003,
+            "n_genes": 1800
+          },
+          "compartment_reference": {
+            "score": 0.18296200067609958,
+            "n_genes": 1800
+          },
+          "residual_correlation": {
+            "score": 0.6225183918530439,
+            "n_genes": 1800
+          }
+        },
+        {
+          "slide_id": "73_3",
+          "tissue_gene_median": {
+            "score": 0.4709780684632937,
+            "n_genes": 1800
+          },
+          "compartment_reference": {
+            "score": 0.3013885285222966,
+            "n_genes": 1800
+          },
+          "residual_correlation": {
+            "score": 0.39494174850968344,
+            "n_genes": 1800
+          }
+        }
+      ],
+      "pooled_sensitivity_not_primary": {
+        "tissue_gene_median": 0.601089718007024,
+        "compartment_reference": 0.33090286270217306,
+        "residual_correlation": 0.4982459751270836,
+        "n_cells": 587
+      },
+      "used_for_checkpoint_selection": false
+    },
+    "halfmix": {
+      "model": "halfmix",
+      "seed": 42,
+      "fold": 3,
+      "test_patient": "73",
+      "primary": {
+        "tissue_gene_median": 0.5836221842104778,
+        "compartment_reference": 0.24217526459919808,
+        "residual_correlation": 0.5133151894345285
+      },
+      "per_slide": [
+        {
+          "slide_id": "73_2",
+          "tissue_gene_median": {
+            "score": 0.6914958475660704,
+            "n_genes": 1800
+          },
+          "compartment_reference": {
+            "score": 0.18296200067609958,
+            "n_genes": 1800
+          },
+          "residual_correlation": {
+            "score": 0.6348472882167276,
+            "n_genes": 1800
+          }
+        },
+        {
+          "slide_id": "73_3",
+          "tissue_gene_median": {
+            "score": 0.4757485208548853,
+            "n_genes": 1800
+          },
+          "compartment_reference": {
+            "score": 0.3013885285222966,
+            "n_genes": 1800
+          },
+          "residual_correlation": {
+            "score": 0.3917830906523294,
+            "n_genes": 1800
+          }
+        }
+      ],
+      "pooled_sensitivity_not_primary": {
+        "tissue_gene_median": 0.6398868655481478,
+        "compartment_reference": 0.33090286270217306,
+        "residual_correlation": 0.5393488180255963,
+        "n_cells": 587
+      },
+      "used_for_checkpoint_selection": false
+    },
+    "gate_slide": {
+      "model": "gate_slide",
+      "seed": 42,
+      "fold": 3,
+      "test_patient": "73",
+      "primary": {
+        "tissue_gene_median": 0.5713743961611437,
+        "compartment_reference": 0.24217526459919808,
+        "residual_correlation": 0.49223746058734735
+      },
+      "per_slide": [
+        {
+          "slide_id": "73_2",
+          "tissue_gene_median": {
+            "score": 0.6829708378172481,
+            "n_genes": 1800
+          },
+          "compartment_reference": {
+            "score": 0.18296200067609958,
+            "n_genes": 1800
+          },
+          "residual_correlation": {
+            "score": 0.616231916695426,
+            "n_genes": 1800
+          }
+        },
+        {
+          "slide_id": "73_3",
+          "tissue_gene_median": {
+            "score": 0.4597779545050392,
+            "n_genes": 1800
+          },
+          "compartment_reference": {
+            "score": 0.3013885285222966,
+            "n_genes": 1800
+          },
+          "residual_correlation": {
+            "score": 0.3682430044792687,
+            "n_genes": 1800
+          }
+        }
+      ],
+      "pooled_sensitivity_not_primary": {
+        "tissue_gene_median": 0.6437902114156926,
+        "compartment_reference": 0.33090286270217306,
+        "residual_correlation": 0.5441044098123431,
+        "n_cells": 587
+      },
+      "used_for_checkpoint_selection": false
+    },
+    "gate_block16": {
+      "model": "gate_block16",
+      "seed": 42,
+      "fold": 3,
+      "test_patient": "73",
+      "primary": {
+        "tissue_gene_median": 0.5715400596298323,
+        "compartment_reference": 0.24217526459919808,
+        "residual_correlation": 0.4930684228977886
+      },
+      "per_slide": [
+        {
+          "slide_id": "73_2",
+          "tissue_gene_median": {
+            "score": 0.6831541070138907,
+            "n_genes": 1800
+          },
+          "compartment_reference": {
+            "score": 0.18296200067609958,
+            "n_genes": 1800
+          },
+          "residual_correlation": {
+            "score": 0.6164384885092156,
+            "n_genes": 1800
+          }
+        },
+        {
+          "slide_id": "73_3",
+          "tissue_gene_median": {
+            "score": 0.4599260122457741,
+            "n_genes": 1800
+          },
+          "compartment_reference": {
+            "score": 0.3013885285222966,
+            "n_genes": 1800
+          },
+          "residual_correlation": {
+            "score": 0.3696983572863617,
+            "n_genes": 1800
+          }
+        }
+      ],
+      "pooled_sensitivity_not_primary": {
+        "tissue_gene_median": 0.6409404424877672,
+        "compartment_reference": 0.33090286270217306,
+        "residual_correlation": 0.5433146064241425,
+        "n_cells": 587
+      },
+      "used_for_checkpoint_selection": false
+    },
+    "gate_spatial": {
+      "model": "gate_spatial",
+      "seed": 42,
+      "fold": 3,
+      "test_patient": "73",
+      "primary": {
+        "tissue_gene_median": 0.5739550075588498,
+        "compartment_reference": 0.24217526459919808,
+        "residual_correlation": 0.49681867129777907
+      },
+      "per_slide": [
+        {
+          "slide_id": "73_2",
+          "tissue_gene_median": {
+            "score": 0.6856637228298721,
+            "n_genes": 1800
+          },
+          "compartment_reference": {
+            "score": 0.18296200067609958,
+            "n_genes": 1800
+          },
+          "residual_correlation": {
+            "score": 0.6204363342562675,
+            "n_genes": 1800
+          }
+        },
+        {
+          "slide_id": "73_3",
+          "tissue_gene_median": {
+            "score": 0.4622462922878273,
+            "n_genes": 1800
+          },
+          "compartment_reference": {
+            "score": 0.3013885285222966,
+            "n_genes": 1800
+          },
+          "residual_correlation": {
+            "score": 0.3732010083392906,
+            "n_genes": 1800
+          }
+        }
+      ],
+      "pooled_sensitivity_not_primary": {
+        "tissue_gene_median": 0.6405571811973236,
+        "compartment_reference": 0.33090286270217306,
+        "residual_correlation": 0.5406475212858883,
+        "n_cells": 587
+      },
+      "used_for_checkpoint_selection": false
+    }
+  }
+}

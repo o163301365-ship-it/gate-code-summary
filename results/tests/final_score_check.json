@@ -1,0 +1,220 @@
+{
+  "cyclic_predictions_scored": false,
+  "partial_experiment_refused": true,
+  "partial_refusal": "refusing to score a partial experiment; 240 prediction files are absent. One finished fold is not scored by itself.",
+  "a0_function_test": {
+    "source": "hcc-compartment-archive A0 seed 42, not the new cyclic predictions",
+    "inputs_unchanged": true,
+    "max_abs_diff_vs_published_gene_table": {
+      "patient_85_one_slide": {
+        "tissue": 0.0,
+        "reference": 0.0,
+        "residual": 0.0
+      },
+      "patient_71_published_style_mean_then_gene": {
+        "tissue": 0.0,
+        "reference": 0.0,
+        "residual": 0.0
+      }
+    },
+    "patient_85_primary_equals_published_table": true,
+    "patient_71_published_style_equals_table": true,
+    "patient_71_new_primary_equals_mean_of_slide_medians": true,
+    "patient_71_new_primary_differs_from_published_table": true,
+    "pooled_sensitivity_differs_from_primary": true,
+    "patient_85_primary": {
+      "tissue_gene_median": 0.5626294285142168,
+      "compartment_reference": 0.5229238528314998,
+      "residual_correlation": 0.26400057531821447
+    },
+    "patient_71_a0_primary_mean_of_slide_medians": {
+      "tissue_gene_median": 0.47799210985754015,
+      "compartment_reference": 0.4038326220200939,
+      "residual_correlation": 0.2971260703859737
+    },
+    "patient_71_published_style_median": 0.4607968973252088,
+    "patient_71_pooled_sensitivity": {
+      "tissue_gene_median": 0.29615479855015914,
+      "compartment_reference": 0.2867364183654885,
+      "residual_correlation": 0.1531965864175872,
+      "n_cells": 339
+    }
+  },
+  "inventory": {
+    "seed": 42,
+    "fold": 1,
+    "test_slides": [
+      "71_2",
+      "71_3"
+    ],
+    "validation_slides": [
+      "72_2",
+      "72_3"
+    ],
+    "scores_not_computed": true,
+    "other_seeds_or_folds_present": [],
+    "prediction_trees": [
+      "seed42/fold01/gate_block16",
+      "seed42/fold01/gate_slide",
+      "seed42/fold01/gate_spatial",
+      "seed42/fold01/halfmix",
+      "seed42/fold01/hist_gp",
+      "seed42/fold01/keep_gp"
+    ],
+    "models": {
+      "hist_gp": {
+        "predictions": {
+          "files": [
+            "71_2.npy",
+            "71_3.npy",
+            "MANIFEST.json"
+          ],
+          "shape": [
+            2000,
+            80,
+            64
+          ],
+          "dtype": "float32",
+          "scores_computed": false,
+          "used_for_checkpoint_selection": false,
+          "halfmix_max_abs_vs_parent_mean": null
+        },
+        "weights": {
+          "n_tensors": 366,
+          "bytes": 204093876,
+          "test_slides_used": false,
+          "epoch": 35
+        }
+      },
+      "keep_gp": {
+        "predictions": {
+          "files": [
+            "71_2.npy",
+            "71_3.npy",
+            "MANIFEST.json"
+          ],
+          "shape": [
+            2000,
+            80,
+            64
+          ],
+          "dtype": "float32",
+          "scores_computed": false,
+          "used_for_checkpoint_selection": false,
+          "halfmix_max_abs_vs_parent_mean": null
+        },
+        "weights": {
+          "n_tensors": 372,
+          "bytes": 205478994,
+          "test_slides_used": false,
+          "epoch": 50
+        }
+      },
+      "halfmix": {
+        "predictions": {
+          "files": [
+            "71_2.npy",
+            "71_3.npy",
+            "MANIFEST.json"
+          ],
+          "shape": [
+            2000,
+            80,
+            64
+          ],
+          "dtype": "float32",
+          "scores_computed": false,
+          "used_for_checkpoint_selection": false,
+          "halfmix_max_abs_vs_parent_mean": 0.0
+        },
+        "weights": {
+          "weights": null,
+          "reason": "g=0.5 is not trained",
+          "weight_file_exists": false
+        }
+      },
+      "gate_slide": {
+        "predictions": {
+          "files": [
+            "71_2.npy",
+            "71_3.npy",
+            "MANIFEST.json"
+          ],
+          "shape": [
+            2000,
+            80,
+            64
+          ],
+          "dtype": "float32",
+          "scores_computed": false,
+          "used_for_checkpoint_selection": false,
+          "halfmix_max_abs_vs_parent_mean": null
+        },
+        "weights": {
+          "n_tensors": 6,
+          "bytes": 2366030,
+          "test_slides_used": false,
+          "epoch": 20,
+          "gate_keys_only": true,
+          "freeze_epochs": 40,
+          "freeze_parent_tensors": 423
+        }
+      },
+      "gate_block16": {
+        "predictions": {
+          "files": [
+            "71_2.npy",
+            "71_3.npy",
+            "MANIFEST.json"
+          ],
+          "shape": [
+            2000,
+            80,
+            64
+          ],
+          "dtype": "float32",
+          "scores_computed": false,
+          "used_for_checkpoint_selection": false,
+          "halfmix_max_abs_vs_parent_mean": null
+        },
+        "weights": {
+          "n_tensors": 6,
+          "bytes": 2366030,
+          "test_slides_used": false,
+          "epoch": 40,
+          "gate_keys_only": true,
+          "freeze_epochs": 40,
+          "freeze_parent_tensors": 423
+        }
+      },
+      "gate_spatial": {
+        "predictions": {
+          "files": [
+            "71_2.npy",
+            "71_3.npy",
+            "MANIFEST.json"
+          ],
+          "shape": [
+            2000,
+            80,
+            64
+          ],
+          "dtype": "float32",
+          "scores_computed": false,
+          "used_for_checkpoint_selection": false,
+          "halfmix_max_abs_vs_parent_mean": null
+        },
+        "weights": {
+          "n_tensors": 6,
+          "bytes": 2366030,
+          "test_slides_used": false,
+          "epoch": 15,
+          "gate_keys_only": true,
+          "freeze_epochs": 40,
+          "freeze_parent_tensors": 423
+        }
+      }
+    }
+  },
+  "new_files_unchanged": true
+}

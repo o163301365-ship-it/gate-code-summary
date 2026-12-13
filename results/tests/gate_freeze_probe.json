@@ -1,0 +1,81 @@
+{
+  "train_slide": "73_2",
+  "val_slide_checked": "72_2",
+  "test_slides_loaded": false,
+  "levels": {
+    "slide": {
+      "optimizer_equals_gate_parameters": true,
+      "n_optimizer_tensors": 6,
+      "trainable_names": [
+        "ct_proj.0.weight",
+        "ct_proj.0.bias",
+        "gp_gate_proj.0.weight",
+        "gp_gate_proj.0.bias",
+        "gate_head.weight",
+        "gate_head.bias"
+      ],
+      "non_gate_trainable": [],
+      "parent_trainable": [],
+      "n_parent_tensors": 423,
+      "parent_tensors_changed_after_step": [],
+      "parent_grads_after_backward": [],
+      "gate_received_gradient": true,
+      "parents_left_in_eval_during_train": true,
+      "validation_forward_grad_enabled": false,
+      "validation_output_requires_grad": false,
+      "parent_tensors_changed_after_validation": [],
+      "checkpoint_saved": false
+    },
+    "block16": {
+      "optimizer_equals_gate_parameters": true,
+      "n_optimizer_tensors": 6,
+      "trainable_names": [
+        "ct_proj.0.weight",
+        "ct_proj.0.bias",
+        "gp_gate_proj.0.weight",
+        "gp_gate_proj.0.bias",
+        "gate_head.weight",
+        "gate_head.bias"
+      ],
+      "non_gate_trainable": [],
+      "parent_trainable": [],
+      "n_parent_tensors": 423,
+      "parent_tensors_changed_after_step": [],
+      "parent_grads_after_backward": [],
+      "gate_received_gradient": true,
+      "parents_left_in_eval_during_train": true,
+      "validation_forward_grad_enabled": false,
+      "validation_output_requires_grad": false,
+      "parent_tensors_changed_after_validation": [],
+      "checkpoint_saved": false
+    },
+    "spatial": {
+      "optimizer_equals_gate_parameters": true,
+      "n_optimizer_tensors": 6,
+      "trainable_names": [
+        "ct_proj.0.weight",
+        "ct_proj.0.bias",
+        "gp_gate_proj.0.weight",
+        "gp_gate_proj.0.bias",
+        "gate_head.weight",
+        "gate_head.bias"
+      ],
+      "non_gate_trainable": [],
+      "parent_trainable": [],
+      "n_parent_tensors": 423,
+      "parent_tensors_changed_after_step": [],
+      "parent_grads_after_backward": [],
+      "gate_received_gradient": true,
+      "parents_left_in_eval_during_train": true,
+      "validation_forward_grad_enabled": false,
+      "validation_output_requires_grad": false,
+      "parent_tensors_changed_after_validation": [],
+      "checkpoint_saved": false
+    }
+  },
+  "parent_files_unchanged": true,
+  "test_ids_not_in_probe": [
+    "71_2",
+    "71_3"
+  ]
+}
