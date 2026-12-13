@@ -13,8 +13,8 @@ import numpy as np
 from matplotlib import font_manager
 from matplotlib.patches import FancyBboxPatch
 
-ROOT = Path("/home/wujingxin/HiST-GP/output/zenodo_cyclic_gate")
-OUT = Path("/home/wujingxin/pic_gate/revised")
+ROOT = Path("/home/USER/HiST-GP/output/zenodo_cyclic_gate")
+OUT = Path("/home/USER/pic_gate/revised")
 SCORES = ROOT / "scores" / "per_patient.json"
 AUDIT = ROOT / "tests" / "paired_difference_audit.json"
 PATIENTS = ["71", "72", "73", "74", "83", "84", "85", "86"]

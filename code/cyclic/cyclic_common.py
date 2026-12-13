@@ -15,13 +15,13 @@ from pathlib import Path
 import numpy as np
 import torch
 
-ROOT = Path("/home/wujingxin/HiST-GP/output/zenodo_cyclic_gate")
-HIST_GP = Path("/home/wujingxin/HiST-GP")
-HIST_SRC = Path("/home/wujingxin/HiST-main/HiST-main/src")
-GP_ROOT = Path("/home/wujingxin/HiST-GP/output/zenodo_liv")
-CT_ROOT = Path("/home/wujingxin/HiST-GP/output/zenodo_liv_ct")
-OLD_ROOT = Path("/home/wujingxin/HiST-GP/output/zenodo_patient_pure")
-ARCHIVE = Path("/home/wujingxin/hcc-compartment-archive")
+ROOT = Path("/home/USER/HiST-GP/output/zenodo_cyclic_gate")
+HIST_GP = Path("/home/USER/HiST-GP")
+HIST_SRC = Path("/home/USER/HiST-main/HiST-main/src")
+GP_ROOT = Path("/home/USER/HiST-GP/output/zenodo_liv")
+CT_ROOT = Path("/home/USER/HiST-GP/output/zenodo_liv_ct")
+OLD_ROOT = Path("/home/USER/HiST-GP/output/zenodo_patient_pure")
+ARCHIVE = Path("/home/USER/hcc-compartment-archive")
 
 for entry in (HIST_SRC, HIST_GP, ROOT):
     text = str(entry)

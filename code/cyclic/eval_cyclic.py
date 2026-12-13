@@ -13,12 +13,12 @@ from pathlib import Path
 
 import numpy as np
 
-ROOT = Path("/home/wujingxin/HiST-GP/output/zenodo_cyclic_gate")
-GENE_MAPS = Path("/home/wujingxin/HiST-GP/output/zenodo_liv/gene_maps")
-MASKS = Path("/home/wujingxin/HiST-GP/output/zenodo_liv/compartment")
-PREDICTIONS = Path("/home/wujingxin/hcc-compartment-archive/predictions/A0/seed42")
-PUBLISHED_GENE = Path("/home/wujingxin/hcc-compartment-archive/tables/per_patient_gene.csv")
-PUBLISHED_PATIENT = Path("/home/wujingxin/hcc-compartment-archive/tables/patient_summary.csv")
+ROOT = Path("/home/USER/HiST-GP/output/zenodo_cyclic_gate")
+GENE_MAPS = Path("/home/USER/HiST-GP/output/zenodo_liv/gene_maps")
+MASKS = Path("/home/USER/HiST-GP/output/zenodo_liv/compartment")
+PREDICTIONS = Path("/home/USER/hcc-compartment-archive/predictions/A0/seed42")
+PUBLISHED_GENE = Path("/home/USER/hcc-compartment-archive/tables/per_patient_gene.csv")
+PUBLISHED_PATIENT = Path("/home/USER/hcc-compartment-archive/tables/patient_summary.csv")
 FOLDS = ROOT / "config" / "folds"
 
 N_GENES = 2000
@@ -455,10 +455,10 @@ def run_self_check() -> dict:
         MASKS / "85_2.npy",
         PUBLISHED_GENE,
         PUBLISHED_PATIENT,
-        Path("/home/wujingxin/hcc-compartment-archive/cyclic_split.csv"),
-        Path("/home/wujingxin/HiST-GP/train_eval.py"),
-        Path("/home/wujingxin/HiST-GP/gene_level_p0.py"),
-        Path("/home/wujingxin/HiST-GP/output/zenodo_patient_pure/protocol.json"),
+        Path("/home/USER/hcc-compartment-archive/cyclic_split.csv"),
+        Path("/home/USER/HiST-GP/train_eval.py"),
+        Path("/home/USER/HiST-GP/gene_level_p0.py"),
+        Path("/home/USER/HiST-GP/output/zenodo_patient_pure/protocol.json"),
     ]
     before = {str(path): _fingerprint(path) for path in watched}
 

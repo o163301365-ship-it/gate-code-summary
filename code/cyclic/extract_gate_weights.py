@@ -25,7 +25,7 @@ from cyclic_common import (
 )
 from eval_cyclic import MASKS, load_mask
 
-ROOT = Path("/home/wujingxin/HiST-GP/output/zenodo_cyclic_gate")
+ROOT = Path("/home/USER/HiST-GP/output/zenodo_cyclic_gate")
 PATIENTS = ["71", "72", "73", "74", "83", "84", "85", "86"]
 SEEDS = (42, 43, 44)
 LEVELS = ("slide", "block16", "spatial")

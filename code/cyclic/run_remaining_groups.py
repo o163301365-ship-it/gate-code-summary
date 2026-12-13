@@ -13,8 +13,8 @@ import sys
 import time
 from pathlib import Path
 
-ROOT = Path("/home/wujingxin/HiST-GP/output/zenodo_cyclic_gate")
-PYTHON = "/home/wujingxin/miniconda3/envs/HiST/bin/python"
+ROOT = Path("/home/USER/HiST-GP/output/zenodo_cyclic_gate")
+PYTHON = "/home/USER/miniconda3/envs/HiST/bin/python"
 GPU = "7"
 SKIP = {(42, 1)}
 SEEDS = (42, 43, 44)

@@ -18,13 +18,13 @@ from matplotlib import font_manager
 from matplotlib.colors import LinearSegmentedColormap, TwoSlopeNorm
 from matplotlib.lines import Line2D
 
-ROOT = Path("/home/wujingxin/HiST-GP/output/zenodo_cyclic_gate")
-OUT = Path("/home/wujingxin/pic_gate/revised")
+ROOT = Path("/home/USER/HiST-GP/output/zenodo_cyclic_gate")
+OUT = Path("/home/USER/pic_gate/revised")
 SUMMARY = ROOT / "tests" / "gate_weight_summary.json"
 AUDIT = ROOT / "tests" / "paired_difference_audit.json"
 MAPS = ROOT / "manuscript" / "figures" / "example_71_2_three_seeds.npz"
 SEED42 = ROOT / "manuscript" / "figures" / "example_seed42_patient71_gates.npz"
-MASK = Path("/home/wujingxin/HiST-GP/output/zenodo_liv/compartment/71_2.npy")
+MASK = Path("/home/USER/HiST-GP/output/zenodo_liv/compartment/71_2.npy")
 
 PATIENTS = ["71", "72", "73", "74", "83", "84", "85", "86"]
 SEEDS = (42, 43, 44)
